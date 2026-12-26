@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parinitha B S | Developer Portfolio</title>
+<meta name="claude:search" content="Developer portfolio of Parinitha B S, a Computer Science (AI and ML) student. A single dark, neon-accented page with sections for about, projects, skills, education and contact.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a12;--surface:#101522;--cyan:#55f6ff;--purple:#a78bfa;--text:#edf2ff;--muted:#8792a8;--border:rgba(85,246,255,.15)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background-color:var(--bg);color:var(--text);font-family:'Space Grotesk',sans-serif;overflow-x:hidden;background-image:linear-gradient(rgba(85,246,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(85,246,255,.035) 1px,transparent 1px);background-size:45px 45px}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;width:100%;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:rgba(8,10,18,.9);border-bottom:1px solid var(--border)}
+.logo,.label,.btn,.tags,.link,footer,.num{font-family:'JetBrains Mono',monospace}
+.logo{color:var(--cyan);font-weight:600}
+.links{display:flex;gap:28px;font-size:13px;color:var(--muted)}
+.links a:hover{color:var(--cyan)}
+.menu{display:none;background:none;color:var(--cyan);border:1px solid var(--border);padding:8px 12px}
+section{padding:100px 10% 60px;scroll-margin-top:20px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+h1{font-size:clamp(48px,8vw,92px);line-height:1.05;margin:20px 0}
+h2{font-size:clamp(32px,5vw,46px);margin:12px 0 30px}
+h3{font-size:19px;margin-bottom:14px}
+.grad{color:var(--cyan)}
+.label,.num{color:var(--cyan);font-size:12px;letter-spacing:2px}
+.num{color:var(--purple);margin-bottom:18px}
+p{color:var(--muted);line-height:1.8;font-size:14px}
+.hero p{font-size:17px;max-width:600px;margin-bottom:32px}
+.buttons{display:flex;gap:15px;flex-wrap:wrap}
+.btn{padding:14px 22px;border:1px solid var(--cyan);color:var(--cyan);font-size:12px}
+.primary{background:var(--cyan);color:var(--bg);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);padding:28px}
+.card:hover{border-color:var(--cyan)}
+.tags{color:var(--cyan);font-size:11px;margin-top:18px;line-height:1.8}
+.link{display:inline-block;margin-top:16px;color:var(--cyan);font-size:12px}
+.center{text-align:center}.center .buttons{justify-content:center;margin-top:26px}
+footer{padding:30px 10%;color:var(--muted);font-size:11px;border-top:1px solid var(--border)}
+@media(max-width:800px){.menu{display:block}.links{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--surface);padding:24px;flex-direction:column}.links.open{display:flex}section{padding:90px 7% 40px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home">PBS_</a>
+  <button class="menu" onclick="document.getElementById('links').classList.toggle('open')">MENU ☰</button>
+  <div class="links" id="links" onclick="this.classList.remove('open')">
+    <a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="label">// WELCOME TO MY SPACE</div>
+  <h1>Hi, I’m<br><span class="grad">Parinitha.</span></h1>
+  <p>Computer Science (AI &amp; ML) student. I build applications, explore intelligent systems and turn ideas into working digital experiences.</p>
+  <div class="buttons"><a class="btn primary" href="#projects">EXPLORE PROJECTS</a><a class="btn" href="#contact">GET IN TOUCH</a></div>
+</section>
+
+<section id="about">
+  <div class="label">// 01 — ABOUT ME</div>
+  <h2>A little about <span class="grad">myself.</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Who am I?</h3><p>I’m a Computer Science student specializing in Artificial Intelligence and Machine Learning at The National Institute of Engineering, Mysuru. My interests span software development, machine learning, data science and product thinking. I’m currently learning, experimenting and working towards becoming a better engineer with every project.</p></div>
+    <div class="card"><h3>Quick info</h3><p>Degree: B.E. CSE (AIML)<br>Graduation: 2027<br>Aggregate CGPA: 8.57<br>Focus: Development + AI/ML<br>Status: Open to opportunities</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="label">// 02 — SELECTED WORK</div>
+  <h2>Things I’ve <span class="grad">built.</span></h2>
+  <div class="grid">
+    <div class="card"><div class="num">001 / MACHINE LEARNING</div><h3>Predictive Customer Retention</h3><p>A machine learning solution that predicts customer churn, comparing classification algorithms with preprocessing and hyperparameter tuning.</p><div class="tags">PYTHON · SCIKIT-LEARN · PANDAS</div><a class="link" href="https://github.com/parinitha011" target="_blank">GITHUB PROFILE ↗</a></div>
+    <div class="card"><div class="num">002 / WEB APPLICATION</div><h3>Weather Analytics App</h3><p>An interactive app with live weather monitoring, multiple weather metrics and seven-day forecasts using a weather API.</p><div class="tags">PYTHON · STREAMLIT · API</div><a class="link" href="https://github.com/parinitha011" target="_blank">GITHUB PROFILE ↗</a></div>
+    <div class="card"><div class="num">003 / FULL STACK</div><h3>Subscription Tracker Dashboard</h3><p>A web app to track recurring expenses by category, with filtering, a live budget monitor and JWT authentication.</p><div class="tags">REACT · NODE.JS · MYSQL</div><a class="link" href="https://github.com/parinitha011" target="_blank">GITHUB PROFILE ↗</a></div>
+    <div class="card"><div class="num">004 / GENERATIVE AI</div><h3>Studymate AI</h3><p>A document question-answering chatbot using Retrieval-Augmented Generation. It processes PDFs, retrieves relevant chunks and generates contextual answers.</p><div class="tags">PYTHON · RAG · CHROMADB · NLP</div><a class="link" href="https://github.com/parinitha011" target="_blank">GITHUB PROFILE ↗</a></div>
+    <div class="card"><div class="num">005 / PRODUCT THINKING</div><h3>Duolingo Product Teardown</h3><p>A look at Duolingo from the perspective of a beginner Japanese learner, examining usability, engagement and design decisions.</p><div class="tags">PRODUCT ANALYSIS · UX · RESEARCH</div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="label">// 03 — TECH STACK</div>
+  <h2>My <span class="grad">toolkit.</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Programming</h3><p>Python, JavaScript, SQL, HTML, CSS</p></div>
+    <div class="card"><h3>Development</h3><p>React, Node.js, Streamlit, REST APIs</p></div>
+    <div class="card"><h3>AI &amp; Data</h3><p>Machine Learning, scikit-learn, pandas, NumPy, Matplotlib</p></div>
+    <div class="card"><h3>Databases</h3><p>MySQL, MongoDB, ChromaDB</p></div>
+    <div class="card"><h3>Core concepts</h3><p>Data Structures, Algorithms, OOP, DBMS</p></div>
+    <div class="card"><h3>Tools</h3><p>Git, GitHub, VS Code, Jupyter</p></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="label">// 04 — BACKGROUND</div>
+  <h2>My <span class="grad">journey.</span></h2>
+  <div class="grid">
+    <div class="card"><div class="num">2023 — 2027</div><h3>Bachelor of Engineering</h3><p>The National Institute of Engineering, Mysuru<br>Computer Science and Engineering (AI &amp; ML)<br>Aggregate CGPA: 8.57</p></div>
+    <div class="card"><h3>Certifications</h3><p>Software Engineering, IBM<br>Machine Learning with Python, IBM<br>Python Data Structures, University of Michigan</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card center">
+    <div class="label">// 05 — CONNECT</div>
+    <h2>Let’s build something <span class="grad">interesting.</span></h2>
+    <p>Interested in opportunities, collaborations or just talking about technology? My inbox is open.</p>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:parinithaa.bs@gmail.com">EMAIL ME</a>
+      <a class="btn" href="https://github.com/parinitha011" target="_blank">GITHUB ↗</a>
+      <a class="btn" href="https://linkedin.com/in/parinitha-bs" target="_blank">LINKEDIN ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 PARINITHA B S</footer>
+</body>
+</html>
